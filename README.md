@@ -1,54 +1,50 @@
-# Hi, I'm Sandhya 👋
+<p align="center">
+  <img src="assets/profile.svg" width="900" alt="Sandhya Sharma — Java and Spring Boot backend engineer, AI/ML, B.Tech CSE 2026. Open to SDE and backend roles.">
+</p>
 
-**Backend Engineer | Java • Spring Boot • Python • ML | B.Tech CSE '26**
+## About me
 
-I build backend services, REST APIs, and ML-powered applications, with a growing focus on **Java/Spring Boot backend engineering** and production-oriented system design.
+I'm a **Java & Spring Boot backend engineer** who enjoys building practical REST APIs and services that solve real engineering problems. My focus is backend architecture, API contracts, persistence, event-driven workflows, and reliable service design. I also build AI/ML applications with Python, combining model-based intelligence with useful software.
 
-### 🔧 Current Focus
+**Currently:** building production-oriented backend projects, strengthening system design, and practicing DSA. Open to entry-level SDE and backend engineering opportunities.
 
-- **Java & Spring Boot** — REST APIs, Spring Data JPA, validation, scheduling, and backend architecture
-- **Backend Engineering** — API design, persistence, idempotency, error handling, and service-layer design
-- **Python & AI/ML** — computer vision, model deployment, and AI-powered applications
-- **System Design** — building and documenting production-style services
+[Portfolio](https://sandhyasharma24.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sandhya-sharma-24oct2004) · [Repositories](https://github.com/sandhyasharma24?tab=repositories)
 
-### 🚀 Featured Projects
+<p align="center">
+  <img src="assets/network.svg" width="900" alt="Project metro map: Java, Python, JavaScript and TypeScript, and Jupyter Notebook project lines.">
+</p>
 
-- **[Event-Driven Notification Service](https://github.com/sandhyasharma24/Event-Driven-Notification-Service)**  
-  Java 21 / Spring Boot service for event registration and notification workflows, with JPA, MySQL, scheduled processing, email integration, idempotency handling, validation, Actuator, and OpenAPI.
+## Featured projects
 
-- **[ModernizeX](https://github.com/sandhyasharma24/ModernizeX)**  
-  AI-assisted legacy API modernization project focused on analyzing and modernizing legacy Java APIs.
+<p align="center">
+  <a href="https://github.com/sandhyasharma24/ModernizeX"><img src="assets/project-1.svg" width="49%" alt="ModernizeX — AI-assisted legacy Java API modernization"></a>
+  <a href="https://github.com/sandhyasharma24/Event-Driven-Notification-Service"><img src="assets/project-2.svg" width="49%" alt="Event-Driven Notification Service — Spring Boot workflows"></a>
+  <a href="https://github.com/sandhyasharma24/API-Contract-Monitoring-Platform"><img src="assets/project-3.svg" width="49%" alt="API Contract Monitoring Platform — API contract drift"></a>
+  <a href="https://github.com/sandhyasharma24/real_estate_lead_management_system"><img src="assets/project-4.svg" width="49%" alt="Real Estate Lead Management System — FastAPI and ML"></a>
+  <a href="https://github.com/sandhyasharma24/studymate.ai"><img src="assets/project-5.svg" width="49%" alt="StudyMate AI — AI-powered study application"></a>
+  <a href="https://github.com/sandhyasharma24/Image_generation_system"><img src="assets/project-6.svg" width="49%" alt="Image Generation System — Stable Diffusion and LoRA"></a>
+</p>
 
-- **[StudyMate AI](https://github.com/sandhyasharma24/studymate.ai)**  
-  AI-powered study application.
+<p align="center">
+  <img src="assets/commits.svg" width="900" alt="Recent authored commits in selected public repositories">
+  <img src="assets/stats.svg" width="900" alt="GitHub public contribution summary, active days, longest and current streak">
+  <img src="assets/grid.svg" width="900" alt="GitHub public contributions calendar for the trailing year">
+</p>
 
-- **[API Contract Monitoring Platform](https://github.com/sandhyasharma24/API-Contract-Monitoring-Platform)**  
-  Project focused on monitoring API contracts and compatibility.
+## Technical toolkit
 
-- **[Real Estate Lead Management System](https://github.com/sandhyasharma24/real_estate_lead_management_system)**  
-  Lead-management application combining backend APIs with ML-based lead analysis.
+**Backend:** Java · Spring Boot · Spring Data JPA · Hibernate · REST APIs · Python · FastAPI
 
-- **[Image Generation System](https://github.com/sandhyasharma24/Image_generation_system)**  
-  AI image-generation project using Stable Diffusion, LoRA fine-tuning, and FastAPI.
+**Databases:** MySQL · PostgreSQL · SQL
 
-### 🧰 Technologies
+**AI/ML:** PyTorch · TensorFlow · Keras · OpenCV · YOLO · Hugging Face
 
-**Backend:** Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, Python, FastAPI  
-**Databases:** MySQL, PostgreSQL, SQL  
-**AI/ML:** PyTorch, TensorFlow, Keras, OpenCV, YOLO, Hugging Face  
-**Tools:** Git, GitHub, Docker, Maven, VS Code
+**Tools:** Git · GitHub · Docker · Maven · VS Code
 
-### 🏆 Highlights
+## Highlights
 
-- **Dr. Code Hackathon 2025** — Top 30 out of 430 participants
-- **Google Girl Hackathon 2025** — participated in DSA and AI/model-deployment challenges
-
-### 🔗 Connect
-
-- **[Portfolio](https://sandhyasharma24.github.io/my-portfolio/)**
-- **[LinkedIn](https://www.linkedin.com/in/sandhya-sharma-24oct2004)**
-- **[GitHub](https://github.com/sandhyasharma24)**
+- **Dr. Code Hackathon 2025** — Top 30 out of 430 participants.
+- **Google Girl Hackathon 2025** — participated in DSA and AI/model-deployment challenges.
 
 ---
-
-*Building practical backend systems and AI-powered applications, one project at a time.*
+<p align="center"><sub>Building practical backend systems and AI-powered applications, one project at a time.</sub></p>

@@ -1,0 +1,28 @@
+name: Refresh profile artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public activity and render SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/render.py --refresh
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ scripts/snapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh public profile activity"
+            git push
+          fi

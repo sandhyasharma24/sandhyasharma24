@@ -1,0 +1,554 @@
+{
+  "repos": [
+    {
+      "name": "ModernizeX",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Event-Driven-Notification-Service",
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "API-Contract-Monitoring-Platform",
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "real_estate_lead_management_system",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "studymate.ai",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Emotional-Classification",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "Ticket-Booking-API",
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "customer_engagement_dashboard",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "fusion-dashboard",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "electoral-analysis",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Bearing-Fault-Detector",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "neetcode-submissions",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Image_generation_system",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "CRM_Web_App",
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "TouristManagementAPI",
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "sandhyasharma24",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "suduko-game",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "pygame",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "chipher",
+      "language": "C#",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "hand_digit_classifier",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "smart_attendance-_system",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Smart_Attendance_System",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Bearing_fault_detection_using_RL",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "ValleyOfCubes_Unity3D",
+      "language": "C#",
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "CockroachPanic",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "reverse_engine_search",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Open-World-Intelligent-Surveillance-with-SAM-3-and-Mask-Level-Tracking",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "shadow-protocol",
+      "language": "C#",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "my-portfolio",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "DSA-Handbook-for-Coding-Interviews",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "Kage-To-Muon",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "sandhyasharma24.github.io",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "smart-legal-doc-manager",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "endee",
+      "language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "expense-splitter-API",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Retail-Monitoring-system",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "bearing-fault-detector-with-EWMA",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "OpsPilot",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "depzero",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "productpulse",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "orderflow",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "hygieneMojo",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "fork": true
+    }
+  ],
+  "followers": 3,
+  "from": "2025-12-28",
+  "to": "2026-12-30",
+  "days": [
+    [
+      "2026-01-04",
+      3,
+      5
+    ],
+    [
+      "2026-02-22",
+      4,
+      7
+    ],
+    [
+      "2026-04-19",
+      4,
+      7
+    ],
+    [
+      "2026-06-28",
+      1,
+      1
+    ],
+    [
+      "2026-08-30",
+      3,
+      4
+    ],
+    [
+      "2026-09-06",
+      1,
+      1
+    ],
+    [
+      "2025-12-29",
+      1,
+      1
+    ],
+    [
+      "2026-01-19",
+      1,
+      1
+    ],
+    [
+      "2026-02-02",
+      1,
+      1
+    ],
+    [
+      "2026-03-23",
+      2,
+      3
+    ],
+    [
+      "2026-04-20",
+      2,
+      2
+    ],
+    [
+      "2026-08-31",
+      3,
+      5
+    ],
+    [
+      "2026-09-28",
+      2,
+      2
+    ],
+    [
+      "2026-10-05",
+      4,
+      6
+    ],
+    [
+      "2025-12-30",
+      1,
+      1
+    ],
+    [
+      "2026-01-06",
+      1,
+      1
+    ],
+    [
+      "2026-01-20",
+      2,
+      2
+    ],
+    [
+      "2026-09-29",
+      1,
+      1
+    ],
+    [
+      "2026-12-15",
+      2,
+      3
+    ],
+    [
+      "2026-01-21",
+      2,
+      3
+    ],
+    [
+      "2026-01-28",
+      1,
+      1
+    ],
+    [
+      "2026-04-01",
+      1,
+      1
+    ],
+    [
+      "2026-05-06",
+      3,
+      4
+    ],
+    [
+      "2026-12-30",
+      2,
+      3
+    ],
+    [
+      "2026-01-22",
+      1,
+      1
+    ],
+    [
+      "2026-02-19",
+      3,
+      4
+    ],
+    [
+      "2026-03-12",
+      1,
+      1
+    ],
+    [
+      "2026-03-26",
+      2,
+      2
+    ],
+    [
+      "2026-05-07",
+      2,
+      3
+    ],
+    [
+      "2026-09-03",
+      2,
+      2
+    ],
+    [
+      "2026-12-03",
+      2,
+      2
+    ],
+    [
+      "2026-03-13",
+      3,
+      5
+    ],
+    [
+      "2026-07-10",
+      2,
+      3
+    ],
+    [
+      "2026-11-13",
+      1,
+      1
+    ],
+    [
+      "2026-01-03",
+      2,
+      2
+    ],
+    [
+      "2026-02-21",
+      1,
+      1
+    ],
+    [
+      "2026-03-21",
+      1,
+      1
+    ],
+    [
+      "2026-03-28",
+      2,
+      2
+    ],
+    [
+      "2026-04-18",
+      2,
+      3
+    ],
+    [
+      "2026-08-29",
+      4,
+      6
+    ]
+  ],
+  "commits": [
+    {
+      "repo": "neetcode-submissions",
+      "sha": "8ed96da",
+      "message": "Bulk sync: 3 submissions",
+      "date": "2026-12-15",
+      "url": "https://github.com/sandhyasharma24/neetcode-submissions/commit/8ed96dae2e341b1de45f3d2d0334cd359e435b38"
+    },
+    {
+      "repo": "neetcode-submissions",
+      "sha": "15c0f11",
+      "message": "Initialize NeetCode solutions repository",
+      "date": "2026-12-15",
+      "url": "https://github.com/sandhyasharma24/neetcode-submissions/commit/15c0f11d8f809d1282e1589c93d07777a3ff99f2"
+    },
+    {
+      "repo": "ModernizeX",
+      "sha": "48e1558",
+      "message": "Phase 0+1: honest failures, Git/ZIP ingestion, language detection",
+      "date": "2026-12-03",
+      "url": "https://github.com/sandhyasharma24/ModernizeX/commit/48e155833d0cad2efcf1addb347c377f3a23d966"
+    },
+    {
+      "repo": "ModernizeX",
+      "sha": "7eba15b",
+      "message": "chore: baseline commit before Phase 0 and Phase 1 fixes",
+      "date": "2026-12-03",
+      "url": "https://github.com/sandhyasharma24/ModernizeX/commit/7eba15bf72edd0ac552b43f31a8bdb0f89c9ac69"
+    },
+    {
+      "repo": "Event-Driven-Notification-Service",
+      "sha": "a7317fc",
+      "message": "Add recruiter-friendly project README",
+      "date": "2026-10-05",
+      "url": "https://github.com/sandhyasharma24/Event-Driven-Notification-Service/commit/a7317fce2b17a0b1eb0c9065d0f7e4d9c6399ade"
+    },
+    {
+      "repo": "API-Contract-Monitoring-Platform",
+      "sha": "c7a4481",
+      "message": "docs: add project README",
+      "date": "2026-10-05",
+      "url": "https://github.com/sandhyasharma24/API-Contract-Monitoring-Platform/commit/c7a44815858a12128a3c96d0637aaac5eee08aa7"
+    },
+    {
+      "repo": "studymate.ai",
+      "sha": "785f5ad",
+      "message": "docs: improve StudyMate AI README",
+      "date": "2026-10-05",
+      "url": "https://github.com/sandhyasharma24/studymate.ai/commit/785f5adfadd5045da744aaba19addc1cd123f399"
+    }
+  ]
+}
