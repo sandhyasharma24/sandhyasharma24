@@ -1,71 +1,8 @@
 {
   "repos": [
     {
-      "name": "ModernizeX",
-      "language": "Java",
-      "stars": 0,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "Event-Driven-Notification-Service",
-      "language": "Java",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
       "name": "API-Contract-Monitoring-Platform",
       "language": "Java",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "real_estate_lead_management_system",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "studymate.ai",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "Emotional-Classification",
-      "language": null,
-      "stars": 1,
-      "forks": 0,
-      "fork": true
-    },
-    {
-      "name": "Ticket-Booking-API",
-      "language": "Java",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "customer_engagement_dashboard",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "fusion-dashboard",
-      "language": "CSS",
-      "stars": 0,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "electoral-analysis",
-      "language": "JavaScript",
       "stars": 1,
       "forks": 0,
       "fork": false
@@ -78,9 +15,44 @@
       "fork": false
     },
     {
-      "name": "neetcode-submissions",
+      "name": "Bearing_fault_detection_using_RL",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "CRM_Web_App",
       "language": "Java",
-      "stars": 0,
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "CockroachPanic",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "DSA-Handbook-for-Coding-Interviews",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "Emotional-Classification",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "Event-Driven-Notification-Service",
+      "language": "Java",
+      "stars": 1,
       "forks": 0,
       "fork": false
     },
@@ -92,7 +64,49 @@
       "fork": false
     },
     {
-      "name": "CRM_Web_App",
+      "name": "Kage-To-Muon",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "ModernizeX",
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Open-World-Intelligent-Surveillance-with-SAM-3-and-Mask-Level-Tracking",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "OpsPilot",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Retail-Monitoring-system",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Smart_Attendance_System",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "Ticket-Booking-API",
       "language": "Java",
       "stars": 1,
       "forks": 0,
@@ -106,21 +120,14 @@
       "fork": false
     },
     {
-      "name": "sandhyasharma24",
-      "language": null,
+      "name": "ValleyOfCubes_Unity3D",
+      "language": "C#",
       "stars": 1,
       "forks": 0,
-      "fork": false
+      "fork": true
     },
     {
-      "name": "suduko-game",
-      "language": "C++",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "pygame",
+      "name": "bearing-fault-detector-with-EWMA",
       "language": "Python",
       "stars": 1,
       "forks": 0,
@@ -134,99 +141,22 @@
       "fork": false
     },
     {
-      "name": "hand_digit_classifier",
-      "language": "Python",
+      "name": "customer_engagement_dashboard",
+      "language": "JavaScript",
       "stars": 1,
       "forks": 0,
       "fork": false
     },
     {
-      "name": "smart_attendance-_system",
-      "language": "Jupyter Notebook",
-      "stars": 1,
+      "name": "depzero",
+      "language": "JavaScript",
+      "stars": 0,
       "forks": 0,
       "fork": false
     },
     {
-      "name": "Smart_Attendance_System",
-      "language": "Jupyter Notebook",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "Bearing_fault_detection_using_RL",
-      "language": "Jupyter Notebook",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "ValleyOfCubes_Unity3D",
-      "language": "C#",
-      "stars": 1,
-      "forks": 0,
-      "fork": true
-    },
-    {
-      "name": "CockroachPanic",
-      "language": null,
-      "stars": 1,
-      "forks": 0,
-      "fork": true
-    },
-    {
-      "name": "reverse_engine_search",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "Open-World-Intelligent-Surveillance-with-SAM-3-and-Mask-Level-Tracking",
-      "language": null,
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "shadow-protocol",
-      "language": "C#",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "my-portfolio",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "DSA-Handbook-for-Coding-Interviews",
-      "language": null,
-      "stars": 1,
-      "forks": 0,
-      "fork": true
-    },
-    {
-      "name": "Kage-To-Muon",
-      "language": null,
-      "stars": 1,
-      "forks": 0,
-      "fork": true
-    },
-    {
-      "name": "sandhyasharma24.github.io",
-      "language": "HTML",
-      "stars": 1,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "smart-legal-doc-manager",
-      "language": "Python",
+      "name": "electoral-analysis",
+      "language": "JavaScript",
       "stars": 1,
       "forks": 0,
       "fork": false
@@ -246,36 +176,36 @@
       "fork": false
     },
     {
-      "name": "Retail-Monitoring-system",
-      "language": "Python",
+      "name": "fusion-dashboard",
+      "language": "CSS",
       "stars": 0,
       "forks": 0,
       "fork": false
     },
     {
-      "name": "bearing-fault-detector-with-EWMA",
+      "name": "hand_digit_classifier",
       "language": "Python",
       "stars": 1,
       "forks": 0,
       "fork": false
     },
     {
-      "name": "OpsPilot",
-      "language": "JavaScript",
+      "name": "hygieneMojo",
+      "language": null,
       "stars": 0,
+      "forks": 0,
+      "fork": true
+    },
+    {
+      "name": "my-portfolio",
+      "language": "HTML",
+      "stars": 1,
       "forks": 0,
       "fork": false
     },
     {
-      "name": "depzero",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "fork": false
-    },
-    {
-      "name": "productpulse",
-      "language": "Python",
+      "name": "neetcode-submissions",
+      "language": "Java",
       "stars": 0,
       "forks": 0,
       "fork": false
@@ -288,184 +218,94 @@
       "fork": false
     },
     {
-      "name": "hygieneMojo",
-      "language": null,
+      "name": "productpulse",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
-      "fork": true
+      "fork": false
+    },
+    {
+      "name": "pygame",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "real_estate_lead_management_system",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "reverse_engine_search",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "sandhyasharma24",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "sandhyasharma24.github.io",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "shadow-protocol",
+      "language": "C#",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "smart-legal-doc-manager",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "smart_attendance-_system",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "studymate.ai",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false
+    },
+    {
+      "name": "suduko-game",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0,
+      "fork": false
     }
   ],
   "followers": 3,
   "from": "2025-12-28",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "days": [
-    [
-      "2026-01-04",
-      3,
-      5
-    ],
-    [
-      "2026-02-22",
-      4,
-      7
-    ],
-    [
-      "2026-04-19",
-      4,
-      7
-    ],
-    [
-      "2026-06-28",
-      1,
-      1
-    ],
-    [
-      "2026-08-30",
-      3,
-      4
-    ],
-    [
-      "2026-09-06",
-      1,
-      1
-    ],
     [
       "2025-12-29",
       1,
       1
     ],
     [
-      "2026-01-19",
-      1,
-      1
-    ],
-    [
-      "2026-02-02",
-      1,
-      1
-    ],
-    [
-      "2026-03-23",
-      2,
-      3
-    ],
-    [
-      "2026-04-20",
-      2,
-      2
-    ],
-    [
-      "2026-08-31",
-      3,
-      5
-    ],
-    [
-      "2026-09-28",
-      2,
-      2
-    ],
-    [
-      "2026-10-05",
-      4,
-      6
-    ],
-    [
       "2025-12-30",
-      1,
-      1
-    ],
-    [
-      "2026-01-06",
-      1,
-      1
-    ],
-    [
-      "2026-01-20",
-      2,
-      2
-    ],
-    [
-      "2026-09-29",
-      1,
-      1
-    ],
-    [
-      "2026-12-15",
-      2,
-      3
-    ],
-    [
-      "2026-01-21",
-      2,
-      3
-    ],
-    [
-      "2026-01-28",
-      1,
-      1
-    ],
-    [
-      "2026-04-01",
-      1,
-      1
-    ],
-    [
-      "2026-05-06",
-      3,
-      4
-    ],
-    [
-      "2026-12-30",
-      2,
-      3
-    ],
-    [
-      "2026-01-22",
-      1,
-      1
-    ],
-    [
-      "2026-02-19",
-      3,
-      4
-    ],
-    [
-      "2026-03-12",
-      1,
-      1
-    ],
-    [
-      "2026-03-26",
-      2,
-      2
-    ],
-    [
-      "2026-05-07",
-      2,
-      3
-    ],
-    [
-      "2026-09-03",
-      2,
-      2
-    ],
-    [
-      "2026-12-03",
-      2,
-      2
-    ],
-    [
-      "2026-03-13",
-      3,
-      5
-    ],
-    [
-      "2026-07-10",
-      2,
-      3
-    ],
-    [
-      "2026-11-13",
       1,
       1
     ],
@@ -475,9 +315,69 @@
       2
     ],
     [
+      "2026-01-04",
+      3,
+      5
+    ],
+    [
+      "2026-01-06",
+      1,
+      1
+    ],
+    [
+      "2026-01-19",
+      1,
+      1
+    ],
+    [
+      "2026-01-20",
+      2,
+      2
+    ],
+    [
+      "2026-01-21",
+      2,
+      3
+    ],
+    [
+      "2026-01-22",
+      1,
+      1
+    ],
+    [
+      "2026-01-28",
+      1,
+      1
+    ],
+    [
+      "2026-02-02",
+      1,
+      1
+    ],
+    [
+      "2026-02-19",
+      3,
+      4
+    ],
+    [
       "2026-02-21",
       1,
       1
+    ],
+    [
+      "2026-02-22",
+      4,
+      7
+    ],
+    [
+      "2026-03-12",
+      1,
+      1
+    ],
+    [
+      "2026-03-13",
+      3,
+      5
     ],
     [
       "2026-03-21",
@@ -485,9 +385,24 @@
       1
     ],
     [
+      "2026-03-23",
+      2,
+      3
+    ],
+    [
+      "2026-03-26",
+      2,
+      2
+    ],
+    [
       "2026-03-28",
       2,
       2
+    ],
+    [
+      "2026-04-01",
+      1,
+      1
     ],
     [
       "2026-04-18",
@@ -495,9 +410,94 @@
       3
     ],
     [
+      "2026-04-19",
+      4,
+      7
+    ],
+    [
+      "2026-04-20",
+      2,
+      2
+    ],
+    [
+      "2026-05-06",
+      3,
+      4
+    ],
+    [
+      "2026-05-07",
+      2,
+      3
+    ],
+    [
+      "2026-06-28",
+      1,
+      1
+    ],
+    [
+      "2026-07-10",
+      2,
+      3
+    ],
+    [
       "2026-08-29",
       4,
       6
+    ],
+    [
+      "2026-08-30",
+      3,
+      4
+    ],
+    [
+      "2026-08-31",
+      3,
+      5
+    ],
+    [
+      "2026-09-03",
+      2,
+      2
+    ],
+    [
+      "2026-09-06",
+      1,
+      1
+    ],
+    [
+      "2026-09-28",
+      2,
+      2
+    ],
+    [
+      "2026-09-29",
+      1,
+      1
+    ],
+    [
+      "2026-10-05",
+      4,
+      6
+    ],
+    [
+      "2026-11-13",
+      1,
+      1
+    ],
+    [
+      "2026-12-03",
+      2,
+      2
+    ],
+    [
+      "2026-12-15",
+      2,
+      3
+    ],
+    [
+      "2026-12-30",
+      3,
+      4
     ]
   ],
   "commits": [
@@ -549,6 +549,13 @@
       "message": "docs: improve StudyMate AI README",
       "date": "2026-10-05",
       "url": "https://github.com/sandhyasharma24/studymate.ai/commit/785f5adfadd5045da744aaba19addc1cd123f399"
+    },
+    {
+      "repo": "real_estate_lead_management_system",
+      "sha": "24632d6",
+      "message": "docs: align README with current implementation",
+      "date": "2026-10-05",
+      "url": "https://github.com/sandhyasharma24/real_estate_lead_management_system/commit/24632d6b153e80b5e1225df18bf064462b815655"
     }
   ]
 }
